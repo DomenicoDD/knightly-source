@@ -8,6 +8,7 @@ This repository publishes corresponding app/native-engine source packages. Sourc
 
 | Platform / version | Source checkpoint | Source package |
 | --- | --- | --- |
+| iOS TestFlight 1.0.0 (20) | `ae77c396a2ff35b9c8ff5a47089e16d470baf180` | [iOS build 20 source release](../../releases/tag/ios-1.0.0-20-source) |
 | iOS TestFlight 1.0.0 (19) | `c0cf0f23388ec2c48320d65008859310e28f99ac` | [iOS build 19 source release](../../releases/tag/ios-1.0.0-19-source) |
 | iOS TestFlight 1.0.0 (18) | `1be1ccc6ecb76dc5d0f0f0d7a070a723ccbdf1ad` | [iOS build 18 source release](../../releases/tag/ios-1.0.0-18-source) |
 | iOS TestFlight 1.0.0 (17) | `b3d99b1c5d65c259e917149449037a476a28e412` | [iOS build 17 source release](../../releases/tag/ios-1.0.0-17-source) |
