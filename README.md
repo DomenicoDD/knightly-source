@@ -8,6 +8,8 @@ This repository publishes corresponding app/native-engine source packages. Sourc
 
 | Platform / version | Source checkpoint | Source package |
 | --- | --- | --- |
+| iOS TestFlight 1.0.0 (22) | `2123f5a343b103a37096145ca48a0c09b9a07064` | [iOS build 22 source release](https://github.com/DomenicoDD/knightly-source/releases/tag/ios-1.0.0-22-source) |
+| Android 1.0.0 (22) | `2123f5a343b103a37096145ca48a0c09b9a07064` | [Android code 22 source release](https://github.com/DomenicoDD/knightly-source/releases/tag/android-1.0.0-22-source) |
 | iOS TestFlight 1.0.0 (20) | `ae77c396a2ff35b9c8ff5a47089e16d470baf180` | [iOS build 20 source release](../../releases/tag/ios-1.0.0-20-source) |
 | iOS TestFlight 1.0.0 (21) | `fa556c910362ebd105fa374f78442d69f6a7c48f` | [iOS build 21 source release](../../releases/tag/ios-1.0.0-21-source) |
 | iOS TestFlight 1.0.0 (19) | `c0cf0f23388ec2c48320d65008859310e28f99ac` | [iOS build 19 source release](../../releases/tag/ios-1.0.0-19-source) |
